@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechLab by Jesús Valerio | Analítica Web</title>
+
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f3f4f6; color: #1f2937; margin: 0; line-height: 1.6; }
+    header { background: #1e293b; color: #f8fafc; padding: 2rem; text-align: center; }
+    main { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+    .card { background: #fafaf9; border: 1px solid #d1d5db; border-radius: 10px; padding: 1.5rem; }
+    .price { font-size: 1.25rem; font-weight: bold; color: #0f766e; }
+    button { background: #0f766e; color: #ffffff; border: none; padding: 0.75rem 1.2rem; border-radius: 6px; cursor: pointer; font-weight: bold; width: 100%; }
+    button:hover { background: #115e59; }
+    .info-section { background: #e5e7eb; padding: 4rem 2rem; border-radius: 10px; margin: 4rem 0; }
+    footer { text-align: center; padding: 3rem 1rem; color: #4b5563; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>TechLab · Jesús Valerio</h1>
+    <p>Laboratorio práctico de E-commerce Full-Funnel</p>
+  </header>
+
+  <main>
+    <h2>Catálogo Destacado</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Audífonos Pro</h3>
+        <p class="price">$55 USD</p>
+        <button onclick="alert('Producto seleccionado (Pronto lo mediremos con GTM)')">Agregar al carrito</button>
+      </div>
+
+      <div class="card">
+        <h3>Teclado Mecánico</h3>
+        <p class="price">$79 USD</p>
+        <button onclick="alert('Producto seleccionado (Pronto lo mediremos con GTM)')">Agregar al carrito</button>
+      </div>
+
+      <div class="card">
+        <h3>Soporte Chromebook</h3>
+        <p class="price">$29 USD</p>
+        <button onclick="alert('Producto seleccionado (Pronto lo mediremos con GTM)')">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <section class="info-section">
+      <h2>¿Por qué comprar aquí? (Zona Scroll 50 %)</h2>
+      <p>Esta sección alarga la página a propósito para medir el interés real de lectura (TOFU) con activadores de desplazamiento en Google Tag Manager.</p>
+      <p>Envíos simulados a toda LATAM · Garantía de laboratorio · Datos 100 % reales en GA4.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portafolio Analítica Web · Construido por Jesús Valerio (2026)</p>
+  </footer>
+
+</body>
+</html>
